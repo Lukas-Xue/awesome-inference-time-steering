@@ -194,6 +194,10 @@ Methods that transform activation distributions or integrate a steering field wh
    Jin, Deng, Wang, Shen, Zhang. NeurIPS 2026 (accepted). [paper](https://neurips.cc/virtual/2026/poster/155564)
    Note: learns a concept-conditioned velocity field on a frozen LM; integration time controls strength along curved, token-dependent activation trajectories.
 
+1. **Persona Dosing: Calibrated Activation Steering for Graded Trait Control**
+   Jin, Wang, Deng, Chen, Zhang, Zhang, Shen. arXiv 2026. [paper](https://arxiv.org/abs/2609.36388)
+   Note: calibrates the flow time of a description-conditioned FLAS controller against measured trait expression to target a requested mean intensity.
+
 1. **Conditional Optimal Bridge for Riemannian Activation Steering (COBRAS)**
    Dalili, Sridhar, Narayanan, Mahdavi. NeurIPS 2026 (accepted). [paper](https://neurips.cc/virtual/2026/poster/153803) [code](https://github.com/arshandalili/cobras)
    Note: derives query-adaptive steering from a Schrödinger bridge on the residual-stream hypersphere, with strength gating and abstention away from training support.
